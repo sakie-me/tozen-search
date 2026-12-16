@@ -1,0 +1,38 @@
+# Tozen Search: reads the text inside files (notes, PDF, documents, scanned PDFs) with Recoll.
+# Its index stays apart from Recoll's own (~/.recoll), which is never touched.
+[Unit]
+Description=Tozen Search: content index (Recoll, no network)
+PartOf=graphical-session.target
+After=graphical-session.target
+StartLimitIntervalSec=0
+# Recoll is optional: without it, only the text inside files is missing from the search.
+ConditionPathExists=/usr/bin/recollindex
+
+[Service]
+Type=exec
+# One process: refuses to start if the network is reachable, writes recoll.conf from
+# search.json, then becomes recollindex (watching for changes, after a 60 s wait).
+ExecStart=/usr/bin/python3 %h/.local/share/tozen-search/search/content_index.py 60
+Restart=on-failure
+RestartSec=60
+# recollindex can take long to stop while waiting: do not hold a restart for 90 s.
+TimeoutStopSec=10
+# Fedora ends a late service with this signal: the default one would be reported as a crash.
+WatchdogSignal=SIGKILL
+# Out of the way of everything else.
+Nice=19
+IOSchedulingClass=idle
+CPUQuota=200%
+# Index files readable by this account only.
+UMask=0077
+# No network, ever, enforced by the system: own network namespace (loopback only) and local
+# sockets only. Two locks, none of them in the code. (IPAddressDeny would be a third, but it
+# needs a root service manager: ignored in a user service, so it is not claimed here.)
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+# No name lookups either: the system's resolver (systemd-resolved, avahi, nscd) has the
+# network and would send DNS queries for us. Its sockets, and the system bus, are hidden.
+InaccessiblePaths=-/run/systemd/resolve -/run/dbus/system_bus_socket -/run/avahi-daemon -/run/nscd
+
+[Install]
+WantedBy=graphical-session.target

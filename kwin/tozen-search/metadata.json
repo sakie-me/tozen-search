@@ -1,0 +1,16 @@
+{
+  "KPlugin": {
+    "Id": "tozen-search",
+    "Name": "Tozen Search",
+    "Description": "The Meta key opens Tozen Search, which is kept up to date on the open windows. Local: nothing leaves this PC.",
+    "Description[fr]": "La touche Meta ouvre Tozen Search, et la liste des fenêtres ouvertes lui est tenue à jour. Local : rien ne sort de ce PC.",
+    "Authors": [{ "Name": "SAKIΞ" }],
+    "Website": "https://sakie.me",
+    "License": "GPL-3.0-only",
+    "Version": "0.1.0",
+    "EnabledByDefault": false
+  },
+  "KPackageStructure": "KWin/Script",
+  "X-Plasma-API": "javascript",
+  "X-Plasma-MainScript": "code/main.js"
+}

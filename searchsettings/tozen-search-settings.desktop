@@ -1,0 +1,15 @@
+[Desktop Entry]
+Type=Application
+Name=Tozen Search Settings
+Name[fr]=Réglages de Tozen Search
+GenericName=Search settings
+GenericName[fr]=Réglages de la recherche
+Comment=What the search shows, where it looks, its index
+Comment[fr]=Ce que la recherche montre, où elle cherche, son index
+Exec=/usr/bin/python3 /usr/share/tozen-search/searchsettings/tozen_search_settings.py
+Icon=system-search
+Terminal=false
+Categories=Settings;Utility;
+Keywords=search;tozen;settings;options;index;privacy;
+Keywords[fr]=recherche;search;tozen;réglages;reglages;options;index;confidentialité;
+StartupWMClass=tozen-search-settings

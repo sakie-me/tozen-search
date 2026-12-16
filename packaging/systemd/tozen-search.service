@@ -1,0 +1,26 @@
+# Tozen Search window, kept running so it opens instantly (Meta key).
+[Unit]
+Description=Tozen Search: search window
+PartOf=graphical-session.target
+After=graphical-session.target
+# Keep retrying if the desktop is not ready yet, instead of giving up after 5 quick tries.
+StartLimitIntervalSec=0
+
+[Service]
+ExecStart=/usr/bin/python3 %h/.local/share/tozen-search/search/tozen_search.py
+Restart=on-failure
+RestartSec=2
+# It refuses to run if the system could not cut it off from the network: trying again is useless.
+RestartPreventExitStatus=77
+# Apps opened from the search must survive a restart of this service.
+KillMode=process
+# No Internet, ever: the search indexes the whole computer. Own network namespace (loopback
+# only) and local sockets only. Apps it opens are started by systemd, outside this bubble.
+PrivateNetwork=yes
+RestrictAddressFamilies=AF_UNIX
+# No name lookups either: the system's resolver (systemd-resolved, avahi, nscd) has the
+# network and would send DNS queries for us. Its sockets, and the system bus, are hidden.
+InaccessiblePaths=-/run/systemd/resolve -/run/dbus/system_bus_socket -/run/avahi-daemon -/run/nscd
+
+[Install]
+WantedBy=graphical-session.target

@@ -1,0 +1,32 @@
+Tozen Search
+Copyright (C) 2026 SAKIΞ (https://sakie.me)
+Original repository: https://github.com/sakie-me/tozen-search
+
+This program is free software: you can redistribute it and/or modify it under the
+terms of the GNU General Public License, version 3, as published by the Free
+Software Foundation, with the additional terms below. It comes WITHOUT ANY
+WARRANTY. The full text of the license is in the LICENSE file.
+
+
+Additional terms, under section 7 of the GNU General Public License version 3
+
+1. Credits (section 7b)
+   Every copy, modified or not, keeps this file, the copyright lines of the source
+   files, and the credits the program shows ("About", in its settings): the name
+   SAKIΞ, https://sakie.me, and the address of the original repository.
+
+2. Modified versions change their name (section 7c)
+   A modified version must be clearly marked as different from the original. It
+   uses another name, which does not contain "Tozen", says that it is based on
+   Tozen Search by SAKIΞ, and gives the address of the original repository. It must
+   not be presented as the original, or as made or approved by SAKIΞ.
+   Putting the unchanged program in a package is not a modification.
+
+3. Names and logos (sections 7d and 7e)
+   This license gives no right to the names "Tozen", "Tozen Search", "当然" and
+   "SAKIΞ", nor to their logos. They belong to SAKIΞ. Two uses are allowed:
+   - unmodified copies of Tozen Search carry them, exactly as they are;
+   - modified versions may name Tozen Search and SAKIΞ to say where they come from.
+   Logo images are not covered by the GNU General Public License: they may be
+   redistributed with unmodified copies, never changed, and modified versions
+   leave them out.
