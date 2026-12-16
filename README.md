@@ -1,10 +1,10 @@
 # Tozen Search
 
+![Tozen Search](social-preview.png)
+
 **If it exists, we find it.**
 
 If it's there and it doesn't come up, that's a bug. [Tell me](#something-does-not-work).
-
-![Tozen Search](social-preview.png)
 
 Press Meta, type, press Enter. Tozen Search finds your apps, open windows, files, the text inside your files, system settings, browser tabs and bookmarks. One window, one list, and two or three letters are usually enough. It runs on **KDE Plasma 6**.
 
