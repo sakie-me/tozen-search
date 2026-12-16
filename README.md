@@ -103,12 +103,7 @@ The Meta key goes back to what it did before, and the index is erased. Add `--al
 
 ## Something does not work
 
-Open an [issue](https://github.com/sakie-me/tozen-search/issues) and tell me what you did, what you expected, what happened, and your distribution. These two lines help a lot (have a look before you paste them: they may contain a file name):
-
-```
-plasmashell --version
-journalctl --user -u tozen-search -n 50
-```
+[Tell me here](https://github.com/sakie-me/tozen-search/issues/new/choose). It's a short form, in English or French. You need a GitHub account; without one, find me on [Bluesky](https://bsky.app/profile/sakie.me).
 
 "It's ugly on my screen" or "I typed X and got Y first" are good reports too.
 

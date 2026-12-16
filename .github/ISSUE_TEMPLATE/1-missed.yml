@@ -1,0 +1,42 @@
+name: It missed something
+description: It exists, you typed it, and it didn't come up.
+title: "Missed: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If it's there and it doesn't come up, that's a bug. Thank you for telling me. English or French, both are fine.
+
+        **Everyone can read this page.** Say what kind of thing it was, not the real name of your file.
+  - type: textarea
+    id: what
+    attributes:
+      label: What were you looking for?
+      placeholder: A scanned invoice, a window, a photo from last week...
+    validations:
+      required: true
+  - type: input
+    id: typed
+    attributes:
+      label: What did you type?
+      description: If it's private, change the words and keep the idea.
+    validations:
+      required: true
+  - type: dropdown
+    id: system
+    attributes:
+      label: Your distribution
+      options:
+        - Arch, CachyOS or another Arch family
+        - Debian
+        - Ubuntu or Kubuntu
+        - Fedora
+        - openSUSE
+        - Something else (name it in your text)
+    validations:
+      required: true
+  - type: input
+    id: thanks
+    attributes:
+      label: Want to be on the thank-you page?
+      description: Write the name or nickname to show there. Leave it empty if you'd rather not.
