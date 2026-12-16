@@ -66,7 +66,7 @@ You need KDE Plasma 6 and systemd. Tested for real on **CachyOS (Arch), Debian 1
 
 For now it takes a terminal. Real packages, the kind you double-click and that update with the rest of your system, will come with the stable version.
 
-1. On this page, click **Code**, then **Download ZIP**, and unpack it.
+1. Download [tozen-search-0.1.0-beta.zip](https://github.com/sakie-me/tozen-search/releases/download/v0.1.0-beta/tozen-search-0.1.0-beta.zip) and unpack it.
 2. Open the unpacked folder in Dolphin, right-click an empty spot and open a terminal there (or press F4).
 3. Type this, then Enter:
 
