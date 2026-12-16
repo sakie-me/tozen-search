@@ -139,8 +139,15 @@ def family():
     return None
 
 
-def check_needs():
+def find_missing():
+    """What is missing, the family of this system, and the packages that bring it."""
     missing = [n for n in NEEDS if not present(n[0])]
+    system = family()
+    return missing, system, sorted({n[3][system] for n in missing if system in n[3]})
+
+
+def check_needs():
+    missing, system, packages = find_missing()
     # One line per thing missing, even when it comes in several packages.
     required = list(dict.fromkeys(n[1] for n in missing if n[2]))
     optional = list(dict.fromkeys(n[1] for n in missing if not n[2]))
@@ -152,9 +159,7 @@ def check_needs():
         say(tr("Optional (everything else works without it):"))
         for need in optional:
             say(f"  - {tr(need)}")
-    system = family()
     if missing and system:
-        packages = sorted({n[3][system] for n in missing if system in n[3]})
         command, after = FAMILIES[system], ""
         if Path("/run/ostree-booted").exists():     # Fedora Kinoite and the like
             command, after = "rpm-ostree install", tr("\nThen restart the PC, and run the installation again.")

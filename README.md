@@ -8,7 +8,7 @@ If it's there and it doesn't come up, that's a bug. [Tell me](#something-does-no
 
 Press Meta, type, press Enter. Tozen Search finds your apps, open windows, files, the text inside your files, system settings, browser tabs and bookmarks. One window, one list, and two or three letters are usually enough. It runs on **KDE Plasma 6**.
 
-**This is a beta (0.1.0).** It works every day on a real PC and it was tested on five distributions, but it hasn't met many different computers yet.
+**This is a beta (0.1.1).** It works every day on a real PC and it was tested on five distributions, but it hasn't met many different computers yet.
 
 ## It can't reach the Internet
 
@@ -19,7 +19,7 @@ It sees a lot. That's how it finds things. It just has no way to tell anyone: it
 - It's your index. It sits on your PC and nowhere else. Look inside, or delete it whenever you like.
 - No account, no statistics, no web results, no ads.
 
-Don't take my word for it. Once it is installed, this checks it on your own PC:
+Don't take my word for it. Once it is installed, this checks it on your own PC (in a terminal, from the `program` folder):
 
 ```
 python3 tools/check_network.py
@@ -64,33 +64,33 @@ English and French. It follows the language of your PC, and shows English for al
 
 You need KDE Plasma 6 and systemd. Tested for real on **CachyOS (Arch), Debian 13, Kubuntu 26.04, Fedora 45 KDE and openSUSE Tumbleweed**, with Plasma 6.3 to 6.8.
 
-For now it takes a terminal. Real packages, the kind you double-click and that update with the rest of your system, will come with the stable version.
+1. Download [tozen-search-0.1.1-beta.zip](https://github.com/sakie-me/tozen-search/releases/download/v0.1.1-beta/tozen-search-0.1.1-beta.zip) and unpack it.
+2. Double-click **Install Tozen Search**. KDE asks what to do with the file: choose **Launch** (or **Execute**).
+3. Follow the window.
 
-1. Download [tozen-search-0.1.0-beta.zip](https://github.com/sakie-me/tozen-search/releases/download/v0.1.0-beta/tozen-search-0.1.0-beta.zip) and unpack it.
-2. Open the unpacked folder in Dolphin, right-click an empty spot and open a terminal there (or press F4).
-3. Type this, then Enter:
-
-```
-python3 install.py
-```
-
-If something is missing, it changes nothing and gives you the one line to copy for your system. Run that line, then `python3 install.py` again.
+If something is missing on your PC, it tells you what, and offers to add it from your distribution. Your system then asks for your password.
 
 Press Meta. The first time, it needs a moment to read your file names, and longer to read what is inside the files.
 
-Everything goes into your home folder. No administrator rights, nothing downloaded. The Meta key stops opening the Plasma menu (a click on its icon still does), and you get it back if you remove Tozen Search.
+Tozen Search itself goes into your home folder, for you only. The Meta key stops opening the Plasma menu (a click on its icon still does), and you get it back if you remove Tozen Search.
+
+### With a terminal
+
+If you prefer, open one in the `program` folder and type `python3 install.py`. It does the same, except for missing tools: it changes nothing and gives you the one line to copy for your system.
 
 ### Update
 
-Download the new version and run `python3 install.py` again. Your settings stay. The search can't check for updates by itself, since it has no Internet. On GitHub, **Watch > Custom > Releases** tells you when there is one.
+Download the new version and double-click **Install Tozen Search** again, then **Update**. Your settings stay. The search can't check for updates by itself, since it has no Internet. On GitHub, **Watch > Custom > Releases** tells you when there is one.
 
 ### Remove
+
+Double-click **Install Tozen Search** again, then **Remove**. If you no longer have the folder:
 
 ```
 python3 ~/.local/share/tozen-search/uninstall.py
 ```
 
-The Meta key goes back to what it did before, and the index is erased. Add `--all` to erase your settings too.
+The Meta key goes back to what it did before, and the index is erased. Your settings stay; add `--all` to that line to erase them too.
 
 ## Good to know
 

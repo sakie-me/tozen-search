@@ -11,8 +11,6 @@ import json
 import os
 from pathlib import Path
 
-from PyQt6.QtCore import QLocale
-
 LANGS = Path(__file__).resolve().with_name("langs")
 
 
@@ -60,8 +58,10 @@ def mine(by_language):
 
 def number(n):
     """168358 -> "168 358" or "168,358", as the user's country writes it."""
+    from PyQt6.QtCore import QLocale       # here: the installer uses the texts before PyQt6 is there
     return QLocale.system().toString(int(n))
 
 
 def decimal_mark():
+    from PyQt6.QtCore import QLocale
     return QLocale.system().decimalPoint()

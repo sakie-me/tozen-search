@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Install Tozen Search
+Name[fr]=Installer Tozen Search
+Comment=Installs, updates or removes Tozen Search
+Comment[fr]=Installe, met à jour ou retire Tozen Search
+Icon=system-software-install
+Exec=/usr/bin/python3 -c "import os,sys,urllib.parse as u; d=os.path.dirname(u.unquote(sys.argv[1]).removeprefix('file://')); p=[os.path.join(d,s,'install_window.py') for s in ('program','')]; os.execv(sys.executable,[sys.executable,next(filter(os.path.exists,p))])" %k
+Terminal=false

@@ -1,5 +1,11 @@
 # Changes
 
+## 0.1.1-beta (December 2026)
+
+- Install with a double-click: no terminal, no command to type. The same file updates and removes Tozen Search.
+- If a tool is missing, it offers to add it from your distribution.
+- The zip now shows only two things: the installer and a folder with everything else.
+
 ## 0.1.0-beta (December 2026)
 
 First public version, for KDE Plasma 6.

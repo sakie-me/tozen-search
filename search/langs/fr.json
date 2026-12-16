@@ -210,5 +210,17 @@
  "It relies on": "Elle s'appuie sur",
  "Imagined, directed and polished by SAKIΞ. With thanks to Claude for the kind collaboration.": "Imaginé, dirigé et peaufiné par SAKIΞ. Remerciements à Claude pour son aimable collaboration.",
  "Free software, under the GNU GPL version 3: you may use it, share it and change it. It comes without any warranty.": "Logiciel libre, sous licence GNU GPL version 3 : tu peux l'utiliser, le partager et le modifier. Il est fourni sans aucune garantie.",
- "The Tozen names and logos belong to SAKIΞ. A modified version takes another name and keeps these credits.": "Les noms et les logos Tozen appartiennent à SAKIΞ. Une version modifiée change de nom et garde ces crédits."
+ "The Tozen names and logos belong to SAKIΞ. A modified version takes another name and keeps these credits.": "Les noms et les logos Tozen appartiennent à SAKIΞ. Une version modifiée change de nom et garde ces crédits.",
+ "Tozen Search uses these free tools, and they are missing on this PC:": "Tozen Search utilise ces outils libres, et ils manquent sur ce PC :",
+ "Add them? They come from your distribution, and your system will ask for the password.": "Les ajouter ? Ils viennent de ta distribution, et ton système te demandera le mot de passe.",
+ "Add them": "Les ajouter",
+ "Go on without": "Continuer sans",
+ "Adding what is missing. This can take a few minutes…": "Ajout de ce qui manque. Ça peut prendre quelques minutes…",
+ "They were not added, so nothing was installed.\n\nTo add them yourself, in a terminal:\n{command}": "Ils n'ont pas été ajoutés, donc rien n'a été installé.\n\nPour les ajouter toi-même, dans un terminal :\n{command}",
+ "Tozen Search is already on this PC. Your settings stay, whatever you choose.": "Tozen Search est déjà sur ce PC. Tes réglages restent, quoi que tu choisisses.",
+ "Update": "Mettre à jour",
+ "Removing Tozen Search…": "Retrait de Tozen Search…",
+ "Install Tozen Search?\n\nIt goes into your home folder, for you only. The {key} key will open it instead of the Plasma menu.": "Installer Tozen Search ?\n\nElle va dans ton dossier personnel, pour toi seulement. La touche {key} l'ouvrira à la place du menu de Plasma.",
+ "Install": "Installer",
+ "Tozen Search can work right now. It does more with these free tools, missing on this PC:": "Tozen Search peut déjà fonctionner. Elle en fait plus avec ces outils libres, absents de ce PC :"
 }

@@ -9,15 +9,7 @@ import time
 from pathlib import Path
 
 sys.path.append(str(Path(__file__).resolve().parent / "search"))      # the texts, shared with the search
-try:
-    from lang import CODE, tr  # noqa: E402,F401
-except ImportError:                                # no PyQt6 yet: the installer says so, in English
-    CODE = "en"
-
-    def tr(text, **values):
-        for name, value in values.items():
-            text = text.replace("{" + name + "}", str(value))
-        return text
+from lang import CODE, tr  # noqa: E402,F401
 
 
 class Stop(Exception):
