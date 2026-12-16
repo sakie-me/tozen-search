@@ -1,20 +1,23 @@
 # Tozen Search
 
-**Press Meta, type, press Enter.**
+**If it exists, we find it.**
+
+If it's there and it doesn't come up, that's a bug. [Tell me](#something-does-not-work).
 
 ![Tozen Search](social-preview.png)
 
-Tozen Search finds your apps, open windows, files, the text inside your files, system settings, browser tabs and bookmarks. One window, one list, and two or three letters are usually enough. It runs on **KDE Plasma 6**.
+Press Meta, type, press Enter. Tozen Search finds your apps, open windows, files, the text inside your files, system settings, browser tabs and bookmarks. One window, one list, and two or three letters are usually enough. It runs on **KDE Plasma 6**.
 
-**This is a beta (0.1.0).** It works every day on a real PC and it was tested on five distributions, but it hasn't met many different computers yet. If something breaks, [tell me](#something-does-not-work).
+**This is a beta (0.1.0).** It works every day on a real PC and it was tested on five distributions, but it hasn't met many different computers yet.
 
 ## It can't reach the Internet
 
-A search that reads your whole PC had better keep it to itself. So this one isn't just asked to behave: it runs cut off from the network, by the system itself. If your system can't cut it off, it refuses to start.
+It sees a lot. That's how it finds things. It just has no way to tell anyone: it runs cut off from the network, by the system itself. If your system can't cut it off, it refuses to start.
 
 - The search sends nothing to the Internet. It helps you find what you already have, and each thing keeps its own destination: a bookmark opens in your browser, a document stays on your disk.
 - Nothing leaves the search before you press Enter (or click).
-- No account, no statistics, no web results, no ads. Its index stays in your home folder.
+- It's your index. It sits on your PC and nowhere else. Look inside, or delete it whenever you like.
+- No account, no statistics, no web results, no ads.
 
 Don't take my word for it. Once it is installed, this checks it on your own PC:
 
@@ -36,6 +39,8 @@ python3 tools/check_network.py
 
 ## What it finds
 
+You don't have to tidy up. We find it anyway.
+
 | | |
 |---|---|
 | **Apps** | by name or by what they do ("photo", "music"). An app that is already open comes back to the front |
@@ -51,7 +56,7 @@ python3 tools/check_network.py
 
 It forgives typos, and says so when it guesses. It remembers what you pick: next time, it comes first.
 
-**Enter** opens, **Shift+Enter** shows a file in its folder, **Ctrl+,** opens the settings, **Escape** closes.
+**Enter** opens, **Shift+Enter** shows a file in its folder, **Ctrl+comma** opens the settings, **Escape** closes.
 
 English and French. It follows the language of your PC, and shows English for all the others.
 
@@ -90,7 +95,7 @@ The Meta key goes back to what it did before, and the index is erased. Add `--al
 ## Good to know
 
 - **Text in images is off.** If you turn it on, you choose which folders it reads. Reading a big folder of images for the first time can keep your PC busy for hours. It does it quietly, but you will hear the fans.
-- **Keep private folders out.** In the settings, "Where to look", you can forbid any folder. Password vaults and secret keys are never read, only their names can show up.
+- **Keep private folders out.** In the settings, "Where to look", you can forbid any folder. The search never looks in there, and none of its files will come up. Password vaults and secret keys are never read, only their names can show up.
 - **Private browsing windows are never shown**, unless you ask for it in the settings.
 - **Chrome tabs:** they are found as long as Chrome keeps its session file readable. Google plans to encrypt it, so this may stop working one day. Firefox is not concerned.
 - **Text inside files on openSUSE** needs Recoll, which isn't in its own repositories. Everything else works without it.
@@ -106,6 +111,8 @@ journalctl --user -u tozen-search -n 50
 ```
 
 "It's ugly on my screen" or "I typed X and got Y first" are good reports too.
+
+**Found something it missed?** If you like, your name or nickname goes on the thank-you page, with a note I write by hand. Never the name of your file, only what kind of thing it was. The page goes up with the first name on it.
 
 ## Why another search?
 
