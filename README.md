@@ -107,7 +107,7 @@ The Meta key goes back to what it did before, and the index is erased. Add `--al
 
 "It's ugly on my screen" or "I typed X and got Y first" are good reports too.
 
-**Found something it missed?** If you like, your name or nickname goes on the thank-you page, with a note I write by hand. Never the name of your file, only what kind of thing it was. The page goes up with the first name on it.
+**Found something it missed?** If you like, your name or nickname goes on the thank-you page. Never the name of your file, only what kind of thing it was. The page goes up with the first name on it.
 
 ## Why another search?
 
